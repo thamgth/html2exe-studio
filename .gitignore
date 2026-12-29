@@ -1,0 +1,12 @@
+# Temporary verification & OS artifacts
+*.tmp
+verify_*.txt
+_v2_rep.txt
+_check.js
+test_*.exe
+final_*.exe
+custom_*.ico
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
