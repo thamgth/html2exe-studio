@@ -20,7 +20,7 @@
 
 ## Why HTML2EXE Studio?
 
-Most browser-based HTML-to-EXE wrappers simply spawn a separate Edge/Chrome `--app` process. That leaves you with two frustrating compromises: a **generic browser icon** in the Windows taskbar and title bar, and an **ugly white browser bar** stealing vertical space from your app.
+Most browser-based HTML-to-EXE wrappers simply spawn a separate Edge/Chrome `--app` process. That leaves you with two frustrating compromises: a **generic browser icon** in the Windows taskbar and title bar, and an **intrusive white browser bar** stealing vertical space from your app.
 
 **HTML2EXE Studio solves both natively inside a single self-contained `.html` converter:**
 
